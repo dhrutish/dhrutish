@@ -1,16 +1,60 @@
-## Hi there 👋
+ # Hi, I’m Dhrutish 👋
 
-<!--
-**dhrutish/dhrutish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a **Senior Laravel & Full-Stack Developer** who builds
+**real-world SaaS products, APIs, and AI-powered systems**.
 
-Here are some ideas to get you started:
+I care deeply about:
+- Clean architecture
+- Scalable backend systems
+- Shipping features that actually work in production
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 What I Work With
+
+**Backend**
+- Laravel (REST APIs, Jobs, Queues, Events)
+- PHP 8+, MySQL, Redis
+
+**Frontend**
+- Next.js, React
+- Tailwind CSS
+
+**AI & Automation**
+- OpenAI / LLM integrations
+- Ad & marketing automation pipelines
+- Background processing & async workflows
+
+**DevOps**
+- Docker
+- CI/CD basics
+- Production deployments
+
+---
+
+## 🚀 What I’m Building
+
+- **AdGPT** – AI-powered ad & campaign generation platform  
+- Scalable backend systems for SaaS products  
+- Automation-heavy workflows that reduce manual work
+
+I focus on **products**, not demo apps.
+
+---
+
+## 🧠 How I Think as an Engineer
+
+- Prefer simple systems over clever ones
+- Design APIs before writing UI
+- Optimize for maintainability, not just speed
+- Document decisions so teams can scale
+
+---
+
+## 📫 Let’s Connect
+
+- GitHub: https://github.com/dhrutish
+- LinkedIn: https://www.linkedin.com/in/dhrutish-ramoliya
+
+If you’re building something serious and need a backend-focused engineer,
+we’ll get along.
