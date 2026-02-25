@@ -119,8 +119,8 @@ High-performance backend using async processing, queues, and modular architectur
 
 ## 📊 GitHub Activity
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=dhrutish&show_icons=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dhrutish&layout=compact)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dhrutish&show_icons=true&theme=transparent&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dhrutish&layout=compact&theme=transparent&hide_border=true)
 
 ---
 
