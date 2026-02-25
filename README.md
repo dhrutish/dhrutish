@@ -1,67 +1,95 @@
 # Hi, I’m Dhrutish 👋
 
-I’m a **Senior Full-Stack Engineer** specializing in building
-**AI-powered SaaS platforms, marketing automation systems, and scalable backend architectures.**
+Full-Stack Platform Engineer building AI-powered marketing platforms,
+automation systems, and scalable SaaS architectures.
 
-I focus on creating production-grade systems that combine:
+I specialize in designing production-grade systems combining:
 
-- Clean architecture
-- High-performance APIs
+- Clean backend architecture
 - Automation-first workflows
-- Real business outcomes (not demo projects)
+- AI integrations
+- Real-world business platforms
+
+Primary focus:
+
+Laravel • Next.js • React • AI integrations • Marketing automation systems
+
+⭐ Currently building AI-driven ad generation and campaign automation platforms.
 
 ---
 
-## 🚀 Core Expertise
+## 🚀 Engineering Capabilities
 
-### Backend & System Architecture
-- Laravel (REST APIs, Queues, Events, Jobs)
-- PHP 8+, MySQL, Redis
-- Scalable API design & modular architectures
-- Background processing & async workflows
+### 🧱 Platform & Backend Architecture
+- Laravel (primary backend framework)
+- PHP 8+
+- Node.js (services & integrations)
+- REST API design
+- Event-driven architecture
+- Queues, jobs & async workflows
+- MySQL, Redis
 
-### Frontend Platforms
-- Next.js / React
+### 🎨 Frontend Platforms
+- Next.js / React (primary frontend stack)
+- Vue.js
 - Tailwind CSS
-- Product-focused UI architecture
+- SaaS dashboards & interactive interfaces
 
-### AI & Marketing Automation
+### 🤖 AI & Marketing Automation
 - OpenAI / LLM integrations
 - AI-powered ad generation systems
-- Marketing automation pipelines
-- Ads API integrations & campaign workflows
+- Marketing automation workflows
+- Ads API integrations & campaign systems
 
-### DevOps & Production
-- Dockerized environments
+### 🛒 CMS & Commerce Systems
+- WordPress (custom themes, plugin integrations, performance optimization)
+- Shopify (store development & integrations)
+- Statamic CMS
+- Headless CMS architectures
+
+### ⚙️ DevOps & Production
+- Docker environments
+- Production deployments
 - CI/CD fundamentals
-- Production deployments & performance optimization
+- Performance optimization
 
 ---
 
-## 🧱 Featured Work
+## 🧱 Featured Systems
 
-- **AdGPT** — AI-powered ad & campaign generation platform
-- Automation-heavy SaaS backends
-- Marketing platform integrations & campaign workflows
+### 🚀 AdGPT — AI Ad Generation Platform
+AI-driven system that generates marketing creatives and campaigns automatically.
 
-I build **products and platforms**, not tutorials.
+Stack:
+Laravel • Next.js • OpenAI • Ads APIs
+
+---
+
+### 📊 Marketing Campaign Automation Platform
+System for managing and automating ad campaigns with scalable workflows and API integrations.
+
+---
+
+### ⚙️ SaaS Backend Architecture
+Automation-heavy backend with async processing, modular design, and scalable API architecture.
 
 ---
 
 ## 🧠 Engineering Principles
 
 - Prefer simple systems over clever ones
-- Design APIs before writing UI
-- Optimize for long-term maintainability
-- Build scalable foundations that teams can extend
+- API-first architecture
+- Maintainability over short-term speed
+- Design for scale from day one
+- Build real products, not demo projects
 
 ---
 
 ## 📈 Current Focus
 
-- AI-driven marketing platforms
-- Automation-first SaaS architecture
-- Intelligent workflow systems
+- AI-powered marketing platforms
+- Automation-first SaaS systems
+- Intelligent workflow platforms
 
 ---
 
@@ -70,4 +98,4 @@ I build **products and platforms**, not tutorials.
 GitHub: https://github.com/dhrutish  
 LinkedIn: https://www.linkedin.com/in/dhrutish-ramoliya
 
-If you're building something ambitious and need a system-focused engineer, let's talk.
+If you're building something ambitious and need a platform-focused engineer, let's talk.
