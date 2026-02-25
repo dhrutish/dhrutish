@@ -1,60 +1,73 @@
- # Hi, I’m Dhrutish 👋
+# Hi, I’m Dhrutish 👋
 
-I’m a **Senior Laravel & Full-Stack Developer** who builds
-**real-world SaaS products, APIs, and AI-powered systems**.
+I’m a **Senior Full-Stack Engineer** specializing in building
+**AI-powered SaaS platforms, marketing automation systems, and scalable backend architectures.**
 
-I care deeply about:
+I focus on creating production-grade systems that combine:
+
 - Clean architecture
-- Scalable backend systems
-- Shipping features that actually work in production
+- High-performance APIs
+- Automation-first workflows
+- Real business outcomes (not demo projects)
 
 ---
 
-## 🔧 What I Work With
+## 🚀 Core Expertise
 
-**Backend**
-- Laravel (REST APIs, Jobs, Queues, Events)
+### Backend & System Architecture
+- Laravel (REST APIs, Queues, Events, Jobs)
 - PHP 8+, MySQL, Redis
-
-**Frontend**
-- Next.js, React
-- Tailwind CSS
-
-**AI & Automation**
-- OpenAI / LLM integrations
-- Ad & marketing automation pipelines
+- Scalable API design & modular architectures
 - Background processing & async workflows
 
-**DevOps**
-- Docker
-- CI/CD basics
-- Production deployments
+### Frontend Platforms
+- Next.js / React
+- Tailwind CSS
+- Product-focused UI architecture
+
+### AI & Marketing Automation
+- OpenAI / LLM integrations
+- AI-powered ad generation systems
+- Marketing automation pipelines
+- Ads API integrations & campaign workflows
+
+### DevOps & Production
+- Dockerized environments
+- CI/CD fundamentals
+- Production deployments & performance optimization
 
 ---
 
-## 🚀 What I’m Building
+## 🧱 Featured Work
 
-- **AdGPT** – AI-powered ad & campaign generation platform  
-- Scalable backend systems for SaaS products  
-- Automation-heavy workflows that reduce manual work
+- **AdGPT** — AI-powered ad & campaign generation platform
+- Automation-heavy SaaS backends
+- Marketing platform integrations & campaign workflows
 
-I focus on **products**, not demo apps.
+I build **products and platforms**, not tutorials.
 
 ---
 
-## 🧠 How I Think as an Engineer
+## 🧠 Engineering Principles
 
 - Prefer simple systems over clever ones
 - Design APIs before writing UI
-- Optimize for maintainability, not just speed
-- Document decisions so teams can scale
+- Optimize for long-term maintainability
+- Build scalable foundations that teams can extend
 
 ---
 
-## 📫 Let’s Connect
+## 📈 Current Focus
 
-- GitHub: https://github.com/dhrutish
-- LinkedIn: https://www.linkedin.com/in/dhrutish-ramoliya
+- AI-driven marketing platforms
+- Automation-first SaaS architecture
+- Intelligent workflow systems
 
-If you’re building something serious and need a backend-focused engineer,
-we’ll get along.
+---
+
+## 📫 Connect
+
+GitHub: https://github.com/dhrutish  
+LinkedIn: https://www.linkedin.com/in/dhrutish-ramoliya
+
+If you're building something ambitious and need a system-focused engineer, let's talk.
