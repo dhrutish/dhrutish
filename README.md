@@ -1,29 +1,33 @@
-<!-- ================= HERO SECTION ================= -->
+<!-- ================= HERO ================= -->
 
 # Hi, I’m Dhrutish 👋
 
-🚀 Full-Stack Platform Engineer building **AI-powered marketing platforms**, automation systems, and scalable SaaS architectures.
+🚀 Full-Stack Platform Engineer specializing in:
 
-I design production-grade systems combining:
+AI-powered marketing platforms • automation systems • scalable SaaS architecture
+
+I design and build production-grade systems focused on:
 
 ✔ Clean backend architecture  
 ✔ Automation-first workflows  
 ✔ AI integrations  
-✔ Scalable product engineering  
+✔ High-performance APIs  
+✔ Real business outcomes
 
-**Primary Stack:**  
-Laravel • Next.js • React • AI Integrations • Marketing Automation Systems
+Primary stack:
+
+Laravel • Next.js • React • AI Integrations • Marketing Automation
 
 ⭐ Currently building AI-driven ad generation and campaign automation platforms.
 
 ---
 
-<!-- ================= QUICK AUTHORITY BADGES ================= -->
+<!-- ================= AUTHORITY BADGES ================= -->
 
 ![Laravel](https://img.shields.io/badge/Laravel-Expert-red)
 ![NextJS](https://img.shields.io/badge/Next.js-Advanced-black)
 ![React](https://img.shields.io/badge/React-Advanced-blue)
-![AI](https://img.shields.io/badge/AI-Engineering-purple)
+![AI](https://img.shields.io/badge/AI-Platform%20Engineering-purple)
 ![SaaS](https://img.shields.io/badge/SaaS-Architecture-green)
 
 ---
@@ -35,22 +39,22 @@ Laravel • Next.js • React • AI Integrations • Marketing Automation Syste
 ### 🧱 Platform & Backend Architecture
 - Laravel (primary backend framework)
 - PHP 8+, MySQL, Redis
-- Node.js services & integrations
-- REST APIs & scalable system design
-- Event-driven architecture
+- Node.js (services & integrations)
+- REST API design & scalable architecture
+- Event-driven systems
 - Queues, jobs & async workflows
 
-### 🎨 Frontend Platforms
-- Next.js / React (primary frontend stack)
+### 🎨 Frontend Engineering
+- Next.js / React (primary stack)
 - Vue.js
 - Tailwind CSS
-- SaaS dashboards & interactive UI systems
+- SaaS dashboards & product interfaces
 
 ### 🤖 AI & Marketing Automation
 - OpenAI / LLM integrations
-- AI-powered ad generation systems
+- AI-powered ad generation
 - Marketing automation pipelines
-- Ads API integrations (campaign workflows)
+- Ads API integrations & campaign workflows
 
 ### 🛒 CMS & Commerce Systems
 - WordPress (custom development & optimization)
@@ -59,10 +63,22 @@ Laravel • Next.js • React • AI Integrations • Marketing Automation Syste
 - Headless CMS architectures
 
 ### ⚙️ DevOps & Production
-- Dockerized environments
+- Docker environments
 - Production deployments
 - CI/CD fundamentals
 - Performance optimization
+
+---
+
+<!-- ================= ECOSYSTEM STORY ================= -->
+
+## 🧩 Platform Ecosystem
+
+Most of my work revolves around building connected systems:
+
+AI generation → marketing automation → campaign platforms → scalable SaaS infrastructure.
+
+I focus on designing modular architectures where each system integrates into a larger automation ecosystem.
 
 ---
 
@@ -71,14 +87,14 @@ Laravel • Next.js • React • AI Integrations • Marketing Automation Syste
 ## 🧱 Featured Systems
 
 ### 🚀 AdGPT — AI Ad Generation Platform
-AI-driven platform generating marketing creatives and campaigns automatically.
+AI-driven system that generates marketing creatives and automates campaign workflows.
 
 Stack: Laravel • Next.js • OpenAI • Ads APIs
 
 ---
 
 ### 📊 Marketing Campaign Automation Platform
-Automation-first system integrating marketing APIs with scalable workflows.
+Automation-heavy system integrating ad APIs with scalable workflows.
 
 ---
 
@@ -87,15 +103,24 @@ High-performance backend using async processing, queues, and modular architectur
 
 ---
 
-<!-- ================= ENGINEERING PHILOSOPHY ================= -->
+<!-- ================= ENGINEERING MINDSET ================= -->
 
 ## 🧠 Engineering Principles
 
 - Prefer simple systems over clever ones
-- API-first architecture
+- API-first design
 - Maintainability over shortcuts
-- Design for long-term scalability
-- Build real products — not demo apps
+- Automation over manual processes
+- Build scalable foundations
+
+---
+
+<!-- ================= ACTIVITY SIGNALS ================= -->
+
+## 📊 GitHub Activity
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=dhrutish&show_icons=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dhrutish&layout=compact)
 
 ---
 
@@ -109,16 +134,7 @@ High-performance backend using async processing, queues, and modular architectur
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
-
-## 📊 GitHub Activity
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=dhrutish&show_icons=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dhrutish&layout=compact)
-
----
-
-<!-- ================= CONNECT ================= -->
+<!-- ================= CONTACT ================= -->
 
 ## 📫 Connect
 
